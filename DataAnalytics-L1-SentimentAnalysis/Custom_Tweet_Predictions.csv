@@ -1,0 +1,10 @@
+Customer Tweet,Predicted Sentiment,Prediction Confidence (%)
+My flight was cancelled and nobody helped me.,Negative,62.05
+Amazing service and very friendly cabin crew!,Positive,83.57
+What time does the flight to Chicago depart?,Neutral,47.64
+I have been waiting for my luggage for three hours.,Negative,95.34
+Thank you for making my journey comfortable.,Positive,97.14
+Can I change my seat before departure?,Neutral,77.41
+The flight was delayed but the staff were helpful.,Negative,78.46
+"Great, another cancelled flight. Just what I needed!",Negative,47.44
+The flight is scheduled to depart at 8 AM.,Neutral,55.5

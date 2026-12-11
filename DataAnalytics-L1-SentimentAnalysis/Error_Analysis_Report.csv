@@ -1,0 +1,7 @@
+Actual Sentiment,Predicted Sentiment,Error Count,Error Percentage,Error Type
+negative,neutral,244,37.77,Negative → Neutral
+neutral,negative,140,21.67,Neutral → Negative
+negative,positive,90,13.93,Negative → Positive
+neutral,positive,65,10.06,Neutral → Positive
+positive,neutral,62,9.6,Positive → Neutral
+positive,negative,45,6.97,Positive → Negative
