@@ -41,6 +41,39 @@ This project focuses on segmenting retail customers based on their purchasing be
 10. Marketing recommendations and conclusion
 11. Exporting segmentation results
 
+## Dataset Details
+
+- Dataset Name: Online Retail Dataset
+- File Name: OnlineRetail.csv
+- Total Rows: 541,909
+- Total Columns: 8
+- Original Unique Customers: 4,372
+- Unique Customers After Cleaning: 4,338
+- Dataset Period: December 2010 – December 2011
+- Customer Segments: 4
+- Engineered Features: Recency, Frequency and Monetary
+
+## Dataset Attributes
+
+- InvoiceNo – Unique invoice or transaction number
+- StockCode – Product identification code
+- Description – Product description
+- Quantity – Number of units purchased
+- InvoiceDate – Date and time of the transaction
+- UnitPrice – Price per product unit
+- CustomerID – Unique customer identification number
+- Country – Customer's country
+
+## Dataset Summary
+
+- Total customers after preprocessing: 4,338
+- Original dataset attributes: 8
+- Engineered features: Recency, Frequency and Monetary
+- Customer segments identified: 4
+
+The original dataset is not included in this repository due
+to GitHub browser upload size limitations.
+
 ## Visualizations
 
 - Elbow Method for customer segmentation
