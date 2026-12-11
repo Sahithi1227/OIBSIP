@@ -156,6 +156,3 @@ The resulting system can support airline customer feedback analysis, complaint p
 
 **Kotra Sahithi**
 
-Data Analytics Intern | Oasis Infobyte
-
-#OIBSIP #DataAnalytics #SentimentAnalysis #MachineLearning #NLP
