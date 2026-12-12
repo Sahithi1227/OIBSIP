@@ -1,0 +1,4 @@
+Wine Sample,Predicted Quality,Low Probability (%),Medium Probability (%),High Probability (%)
+Sample 1,Low,20.18,78.62,1.2
+Sample 2,Medium,1.8,92.26,5.94
+Sample 3,High,0.37,35.1,64.53
