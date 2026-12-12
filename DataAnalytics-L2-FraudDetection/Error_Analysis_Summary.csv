@@ -1,0 +1,5 @@
+Prediction Outcome,Transaction Count,Percentage (%)
+True Negative,42481,99.81672501703518
+True Positive,55,0.12923235978288963
+False Negative,16,0.03759486830047699
+False Positive,7,0.01644775488145868
